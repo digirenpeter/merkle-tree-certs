@@ -12,7 +12,7 @@ This is the working area for the IETF [PLANTS Working Group](https://datatracker
 ## Deployment Guides
 
 * [Certificate Agility for HTTP Servers](https://github.com/tlswg/tls-trust-anchor-ids/blob/main/certificate-agility.md) - A guide to serving Merkle Tree Certificates, focused on HTTP servers
-* Post-Quantum Web PKI Beyond Browsers (*Coming soon*) - A guide to verifying Merkle Tree Certificates, focused on HTTP clients with simpler needs than browsers
+* [Post-Quantum Web PKI For Clients Beyond Browsers](./for-clients.md) - A guide to verifying Merkle Tree Certificates, focused on HTTP clients with simpler needs than browsers
 
 
 ## Contributing
