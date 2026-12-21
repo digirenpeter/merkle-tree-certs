@@ -2,7 +2,7 @@
 
 [Merkle Tree Certificates](https://github.com/ietf-plants-wg/merkle-tree-certs) (MTCs), the post-quantum solution for the Web PKI, are designed to support browser needs: transparency enforcement and taking advantage of an update channel to optimize certificates. However, non-browser clients often have less infrastructure to lean on, but also simpler needs.
 
-To accommodate this, MTCs were designed to allow clients to be able to be compatibly support only a subset of the functionality. This subset is directly analogous to how X.509 certificates work today. Non-browser clients can start, if not stay, at that subset. This document is a guide for such clients to navigate MTCs and the post-quantum transition in general.
+To accommodate this, MTCs were designed to support a subset of client functionality that is directly analogous to how X.509 certificates work today. Non-browser clients can start, if not stay, at that subset. This document is a guide for such clients to navigate MTCs and the post-quantum transition in general.
 
 A minimal post-quantum-ready client should:
 
